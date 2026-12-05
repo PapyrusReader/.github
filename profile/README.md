@@ -10,19 +10,15 @@ Papyrus lets you store, organize, read, and annotate your book library across al
 
 | Repository | Description |
 |---|---|
-| [client](https://github.com/PapyrusReader/client) | Flutter app for Android, iOS, Windows, macOS, Linux, and Web |
-| [server](https://github.com/PapyrusReader/server) | Back-end for self-hosted sync and file storage |
-| [reader](https://github.com/PapyrusReader/reader) | A self-contained book viewer library |
-| [website](https://github.com/PapyrusReader/website) | Landing page |
-| [docs](https://github.com/PapyrusReader/docs) | Documentation |
-| [observability](https://github.com/PapyrusReader/observability) | Observability infrastructure |
+| [client](https://github.com/PapyrusReader/client) | The Flutter app, reader library, sync server, documentation, and observability tools |
+| [website](https://github.com/PapyrusReader/website) | The public Papyrus website |
 
 ### Links
 
 - [Website](https://papyrus-reader.com/)
 - [Application (Web)](https://app.papyrus-reader.com)
-- [Documentation](https://papyrusreader.github.io/client/)
+- [Documentation](https://docs.papyrus-reader.com/)
 
 ### Contributing
 
-Pull requests are always welcome. Check the individual repositories for contribution guidelines and open issues.
+Pull requests are welcome. For work on the app, reader, server, documentation, or observability, see the [contribution guide](https://github.com/PapyrusReader/client/blob/development/CONTRIBUTING.md) and [product issues](https://github.com/PapyrusReader/client/issues). For the public website, see the [website issues](https://github.com/PapyrusReader/website/issues).
