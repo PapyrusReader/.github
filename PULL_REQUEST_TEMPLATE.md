@@ -4,7 +4,7 @@
 
 ## Release note
 
-<!-- In one short sentence, tell readers what’s new, improved or fixed. If readers won’t notice a change, write a single hyphen (-). -->
+<!-- In one short sentence, tell readers what’s new, improved or fixed. Write None for internal changes. -->
 
 ## Verification
 
